@@ -3,7 +3,7 @@
   <img src="assets/ribose-light.svg" width="100%" alt="Sanzhar Bidaulet, full-stack and machine learning, Almaty, Kazakhstan. Animated 3D ASCII model of ribose">
 </picture>
 
-[Telegram](https://t.me/san777bit) · [Kaggle](https://www.kaggle.com/bidauletsanzhar) · [itch.io](https://san777bit.itch.io)
+[Portfolio](https://san777bit.github.io/portfsan/) · [Telegram](https://t.me/san777bit) · [Kaggle](https://www.kaggle.com/bidauletsanzhar) · [itch.io](https://san777bit.itch.io)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
