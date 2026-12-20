@@ -19,6 +19,7 @@ STACK = [
     ("backend", [("Python", "python"), ("FastAPI", "fastapi"), ("NestJS", "nestjs"),
                  ("PostgreSQL", "postgresql"), ("Redis", "redis")]),
     ("ml", [("vLLM", "vllm"), ("Triton", "triton"), ("RDKit", "rdkit"), ("SciPy", "scipy"), ("NumPy", "numpy")]),
+    ("graphics", [("Rust", "rust"), ("wgpu", "wgpu"), ("WGSL", "webgpu")]),
     ("tools", [("Docker", "docker"), ("pytest", "pytest"), ("Godot", "godotengine"), ("Blender", "blender")]),
 ]
 THEMES = {
